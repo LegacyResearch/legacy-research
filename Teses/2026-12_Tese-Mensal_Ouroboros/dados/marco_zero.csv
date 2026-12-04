@@ -1,0 +1,6 @@
+data,indicador,valor,unidade,fonte
+[DATA DO POST],Ibovespa,[preencher],pontos,B3
+[DATA DO POST],Dolar,[preencher],reais,Banco Central
+[DATA DO POST],Ibovespa em dolar,[preencher],pontos/dolar,calculo Legacy
+[DATA DO POST],Nasdaq Composite,[preencher],pontos,Nasdaq
+[DATA DO POST],Fluxo estrangeiro mes anterior,[preencher],bilhoes de reais,B3
