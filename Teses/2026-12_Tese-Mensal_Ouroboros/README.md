@@ -16,8 +16,12 @@ Se a bolha da IA continuar esvaziando devagar, sem virar crise, a bolsa brasilei
 
 ## Prazo
 
-- **Início (marco zero):** [DATA DO POST]
+- **Estudo iniciado:** 27/11/2026
+- **Publicação:** 07/12/2026
+- **Marco zero:** fechamento de 04/12/2026, último pregão antes da publicação
 - **Fim (placar final):** 26/02/2027, último pregão de fevereiro
+
+**Placar ao vivo:** [legacyresearch.github.io/teses.html](https://legacyresearch.github.io/teses.html), atualizado todo dia útil às 19h30.
 
 ## Como medimos
 
@@ -32,34 +36,38 @@ Escritas antes do resultado e não mudam depois.
 
 | Resultado | Condição no dia 26/02/2027 |
 | --- | --- |
-| Acertou | O Ibovespa em dólar rendeu mais que a Nasdaq desde o marco zero **e** o dólar está abaixo de R$ 5,60 |
+| Acertou | O Ibovespa em dólar rendeu mais que a Nasdaq desde o marco zero **e** o dólar está abaixo do valor do marco zero (R$ 5,7084) |
 | Acertou em parte | Só uma das duas condições aconteceu |
 | Errou | Nenhuma das duas aconteceu |
 
 ### A tese é encerrada antes do prazo, como erro, se:
 
-1. O dólar fechar acima de R$ 5,90 em qualquer dia; ou
+1. O dólar fechar acima de R$ 6,10 em qualquer dia; ou
 2. O Ibovespa em dólar e a Nasdaq caírem, os dois, mais de 10% desde o marco zero.
+
+> **Ajuste feito antes da publicação.** A primeira versão das regras pedia dólar abaixo de R$ 5,60 e encerrava a tese com dólar acima de R$ 5,90. Na véspera do post, o dólar já fechava em R$ 5,71, então ajustamos as duas regras ao nível do marco zero em 07/12/2026, antes de publicar. Daqui para frente, elas não mudam.
 
 ## Marco zero
 
-Foto do mercado no dia da publicação. Os dados completos estão em `dados/marco_zero.csv`.
+Foto do mercado no fechamento de 04/12/2026, o último pregão antes da publicação. Os dados estão em `dados/marco_zero.csv`.
 
 | Indicador | Valor |
 | --- | --- |
-| Ibovespa | [preencher] pontos |
-| Dólar | R$ [preencher] |
-| Ibovespa em dólar | [preencher] |
-| Nasdaq Composite | [preencher] pontos |
-| Fluxo estrangeiro na B3 no mês anterior | R$ [preencher] |
+| Ibovespa | 170.284 pontos |
+| Dólar | R$ 5,7084 |
+| Ibovespa em dólar | US$ 29.830 (pontos ÷ dólar) |
+| Nasdaq Composite | 24.186,78 pontos |
+| Fluxo estrangeiro na B3 em novembro | –R$ 7,3 bilhões até 24/11 |
+
+Do marco zero em diante, os fechamentos diários vêm do Yahoo Finance (`^BVSP`, `BRL=X` e `^IXIC`) e ficam no [placar do site](https://github.com/LegacyResearch/LegacyResearch.github.io/blob/main/dados/teses/ouroboros/placar.csv).
 
 ## Acompanhamento
 
 | Etapa | Data | Status |
 | --- | --- | --- |
-| Marco zero | [DATA DO POST] | Publicado |
-| Checkpoint 1 | +30 dias | Aguardando |
-| Checkpoint 2 | +60 dias | Aguardando |
+| Marco zero | 04/12/2026 (publicada em 07/12) | Publicado |
+| Checkpoint 1 | 06/01/2027 | Aguardando |
+| Checkpoint 2 | 05/02/2027 | Aguardando |
 | Placar final | 26/02/2027 | Aguardando |
 
 Os números de cada checkpoint ficam em `dados/checkpoints.csv`, e o resultado final em `placar.md`.
@@ -67,12 +75,12 @@ Os números de cada checkpoint ficam em `dados/checkpoints.csv`, e o resultado f
 ## O que tem nesta pasta
 
 - `README.md`: este arquivo, com a tese e as regras
-- `metodo.md`: detalhes de como os números são coletados
 - `fontes.md`: todas as fontes, com links
 - `dados/`: os números usados, em CSV
-- `post/`: o carrossel exatamente como foi publicado
-- `placar.md`: o veredito no fim do prazo
+- `graficos/`: os gráficos e o script que os gera
+- `post/`: o carrossel exatamente como foi publicado (PDF e uma imagem por página)
+- `placar.md`: o veredito no fim do prazo (entra em 26/02/2027)
 
 ## Fontes principais
 
-Kinea Investimentos (carta "Um Conto de Natal", dez/2026), Forbes Brasil, Itaú BBA via InfoMoney, B3 e Banco Central. Lista completa em `fontes.md`.
+Kinea Investimentos (carta "Um Conto de Natal", dez/2026), BIS, FMI, Goldman Sachs, J.P. Morgan, Jefferies, Forbes Brasil, Itaú BBA via InfoMoney e B3. Lista completa em `fontes.md`.
