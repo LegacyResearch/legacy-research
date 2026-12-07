@@ -1,6 +1,6 @@
 data,indicador,valor,unidade,fonte
-[DATA DO POST],Ibovespa,[preencher],pontos,B3
-[DATA DO POST],Dolar,[preencher],reais,Banco Central
-[DATA DO POST],Ibovespa em dolar,[preencher],pontos/dolar,calculo Legacy
-[DATA DO POST],Nasdaq Composite,[preencher],pontos,Nasdaq
-[DATA DO POST],Fluxo estrangeiro mes anterior,[preencher],bilhoes de reais,B3
+2026-12-04,Ibovespa,170284,pontos,Broadcast via BB Investalk
+2026-12-04,Dolar,5.7084,reais,Broadcast via BB Investalk
+2026-12-04,Ibovespa em dolar,29830,pontos/dolar,calculo Legacy (170284 / 5.7084)
+2026-12-04,Nasdaq Composite,24186.78,pontos,Journal Arta
+2026-11-24,Fluxo estrangeiro novembro (acumulado),-7.3,bilhoes de reais,B3 via brapi
